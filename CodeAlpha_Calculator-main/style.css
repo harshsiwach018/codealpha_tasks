@@ -1,0 +1,130 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  /* Spider-Man Suit Metallic Background */
+  background: radial-gradient(circle at center, #1a0305, #080a14);
+}
+
+.calculator {
+  width: 350px;
+  background-color: #0d111a;
+  border-radius: 24px;
+  border: 2px solid #e62429;
+  box-shadow: 0 0 25px rgba(230, 36, 41, 0.35), 0 0 40px rgba(0, 51, 160, 0.2);
+  padding: 24px;
+}
+
+.calculator-header {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.spidey-badge {
+  color: #ffcc00;
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.display {
+  background-color: #05070d;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+  border: 1px solid rgba(0, 51, 160, 0.5);
+  word-wrap: break-word;
+  word-break: break-all;
+}
+
+.previous-operand {
+  color: #38bdf8;
+  font-size: 0.95rem;
+  min-height: 20px;
+}
+
+.current-operand {
+  color: #ffffff;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  padding: 16px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 12px;
+  /* Dark Spider-Blue Button Base */
+  background-color: #002266;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #0033a0;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 51, 160, 0.4);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Clear & Delete Buttons - Spidey Red Accent */
+.btn-action {
+  background-color: #990000;
+  color: #ffcccc;
+}
+
+.btn-action:hover {
+  background-color: #cc0000;
+  box-shadow: 0 4px 12px rgba(230, 36, 41, 0.4);
+}
+
+/* Math Operators - Spidey Blue */
+.btn-operator {
+  background-color: #0033a0;
+  color: #ffcc00;
+}
+
+.btn-operator:hover {
+  background-color: #0044cc;
+}
+
+/* Equals Button - Iconic Bright Red + Web Glow */
+.btn-equals {
+  background-color: #e62429;
+  color: #ffffff;
+  font-weight: 800;
+  grid-row: span 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 15px rgba(230, 36, 41, 0.5);
+}
+
+.btn-equals:hover {
+  background-color: #ff2a2f;
+  box-shadow: 0 6px 20px rgba(230, 36, 41, 0.7);
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
